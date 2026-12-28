@@ -1,2 +1,5 @@
+from .gsi import run
+
+
 def main() -> None:
-    print("Hello from dota2-companion!")
+    run()
